@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Invoice viewer</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./print.css" media="print">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <p class="status" id="status" role="status" hidden></p>
+  <main id="stage" class="stage">
+    <section id="empty" class="empty">
+      <h1 data-i18n="empty_title">Open an invoice</h1>
+      <p data-i18n="empty_hint">Choose a FatturaPA XML file to read or print.</p>
+      <button id="sample" type="button" data-i18n="sample">View sample invoice</button>
+    </section>
+    <select id="body-select" aria-label="Invoice in file" data-aria="body_select" hidden></select>
+    <div id="document" class="document" hidden></div>
+  </main>
+  <dialog id="pdf-guide" aria-labelledby="pdf-title">
+    <form method="dialog">
+      <h2 id="pdf-title" data-i18n="pdf_title">Save through the print dialog</h2>
+      <p data-i18n="pdf_hint">Choose a PDF destination in the system print dialog, if available. On Linux it may be called Print to File.</p>
+      <footer class="dialog-actions">
+        <button type="submit" value="cancel" autofocus data-i18n="cancel">Cancel</button>
+        <button type="submit" value="print" class="primary" data-i18n="continue_print">Open print dialog</button>
+      </footer>
+    </form>
+  </dialog>
+</body>
+</html>

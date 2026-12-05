@@ -1,0 +1,37 @@
+@page { size: A4 portrait; margin: 14mm; }
+
+body {
+  background: white;
+  color: black;
+}
+
+#body-select, .empty, .status, dialog { display: none !important; }
+.stage { width: auto; padding: 0; }
+
+.document:not([hidden]) > .paper[hidden] { display: block !important; }
+
+.paper {
+  width: auto;
+  min-height: 0;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  box-shadow: none;
+  background: white;
+  color: black;
+  font-size: 10pt;
+}
+
+.paper + .paper { page-break-before: always; break-before: page; }
+.invoice-header, .parties, .invoice-total { break-inside: avoid; }
+.items-title { break-after: avoid; }
+
+.invoice-number { font-size: 21pt; }
+.items { font-size: 9pt; }
+.items th, .items td { padding-block: 0.35em; }
+.items thead { display: table-header-group; }
+.items th { background: transparent; }
+.items tr { break-inside: auto; }
+
+.paper :is(.invoice-label, .invoice-meta dt, .parties h2, .items th) { color: black; }
+.paper :is(.invoice-header, .items td, .items th, .invoice-total) { border-color: black; }

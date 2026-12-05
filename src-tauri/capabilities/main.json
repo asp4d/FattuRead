@@ -1,0 +1,11 @@
+{
+  "identifier": "invoice-viewer",
+  "description": "Local viewer access to invoices, window titles and menu events",
+  "windows": ["main"],
+  "permissions": [
+    "core:window:allow-title",
+    "core:window:allow-set-title",
+    "core:event:allow-listen",
+    "viewer-commands"
+  ]
+}

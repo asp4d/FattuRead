@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./utility.js"></script>
+</head>
+<body class="utility-window">
+  <main>
+    <section id="about-content" aria-labelledby="about-title" hidden>
+      <h1 id="about-title"></h1>
+      <p id="about-version"></p>
+      <p id="about-author"></p>
+      <dl class="about-links">
+        <dt data-i18n="about_website">Website</dt>
+        <dd><a href="https://spadini.dev" data-author-link="website">spadini.dev</a></dd>
+        <dt>GitHub</dt>
+        <dd><a href="https://github.com/asp4d" data-author-link="github">@asp4d</a></dd>
+      </dl>
+      <p class="dialog-error" id="about-link-error" role="status" data-i18n="about_link_error" hidden></p>
+      <footer class="dialog-actions">
+        <button id="window-close" type="button" data-i18n="close">Close</button>
+      </footer>
+    </section>
+    <p class="dialog-error" id="window-error" role="status" data-i18n="error_unavailable" hidden>The invoice viewer could not complete this action.</p>
+  </main>
+</body>
+</html>

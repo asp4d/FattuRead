@@ -1,0 +1,14 @@
+[[permission]]
+identifier = "viewer-commands"
+description = "Open and read an invoice and display the viewer menu."
+commands.allow = ["pick_invoice", "startup_invoice", "sample_invoice", "sync_desktop_menu", "open_utility_window", "load_preferences"]
+
+[[permission]]
+identifier = "settings-commands"
+description = "Read and save appearance and language preferences."
+commands.allow = ["load_preferences", "save_preferences"]
+
+[[permission]]
+identifier = "about-commands"
+description = "Read application information and open its fixed author links."
+commands.allow = ["load_preferences", "about_info", "open_author_link"]

@@ -1,0 +1,6 @@
+{
+  "identifier": "settings-window",
+  "description": "Local preferences and window controls",
+  "windows": ["settings"],
+  "permissions": ["settings-commands", "core:window:allow-close", "core:window:allow-set-title"]
+}

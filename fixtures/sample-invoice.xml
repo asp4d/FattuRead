@@ -1,0 +1,374 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic demonstration. Names, identifiers and addresses are fictional. -->
+<p:FatturaElettronica xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" versione="FPR12">
+  <FatturaElettronicaHeader>
+    <DatiTrasmissione>
+      <IdTrasmittente><IdPaese>IT</IdPaese><IdCodice>00000000000</IdCodice></IdTrasmittente>
+      <ProgressivoInvio>0001</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>0000000</CodiceDestinatario>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA><IdPaese>IT</IdPaese><IdCodice>00000000000</IdCodice></IdFiscaleIVA>
+        <Anagrafica><Denominazione>Officina Demo &amp; Figli</Denominazione></Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede><Indirizzo>Via Esempio 1</Indirizzo><CAP>00000</CAP><Comune>Comune Demo</Comune><Nazione>IT</Nazione></Sede>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA><IdPaese>IT</IdPaese><IdCodice>00000000001</IdCodice></IdFiscaleIVA>
+        <Anagrafica><Denominazione>Studio Città Dimostrativa</Denominazione></Anagrafica>
+      </DatiAnagrafici>
+      <Sede><Indirizzo>Via Esempio 2</Indirizzo><CAP>00000</CAP><Comune>Comune Demo</Comune><Nazione>IT</Nazione></Sede>
+    </CessionarioCommittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody>
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD01</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2026-12-04</Data>
+        <Numero>0001/DEMO</Numero>
+        <ImportoTotaleDocumento>151.28</ImportoTotaleDocumento>
+      </DatiGeneraliDocumento>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <Descrizione>Progettazione del prototipo</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>90.00000000</PrezzoUnitario>
+        <PrezzoTotale>90.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>2</NumeroLinea>
+        <Descrizione>Campioni per verifica qualità</Descrizione>
+        <Quantita>3.00</Quantita>
+        <PrezzoUnitario>8.50</PrezzoUnitario>
+        <PrezzoTotale>25.50</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>3</NumeroLinea>
+        <Descrizione>Materiale: carta &amp; cartone &#xB7; test &lt;campione&gt;</Descrizione>
+        <Quantita>2.00</Quantita>
+        <PrezzoUnitario>4.2500</PrezzoUnitario>
+        <PrezzoTotale>8.50</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <ImponibileImporto>124.00</ImponibileImporto>
+        <Imposta>27.28</Imposta>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+  </FatturaElettronicaBody>
+  <FatturaElettronicaBody>
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD01</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2026-12-04</Data>
+        <Numero>0002/DEMO</Numero>
+      </DatiGeneraliDocumento>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <Descrizione>Campione 01 - controllo qualità, misurazioni e finitura</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>5.0000</PrezzoUnitario>
+        <PrezzoTotale>5.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>2</NumeroLinea>
+        <Descrizione>Campione 02 - controllo qualità, misurazioni e finitura</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>5.0000</PrezzoUnitario>
+        <PrezzoTotale>5.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>3</NumeroLinea>
+        <Descrizione>Campione 03 - controllo qualità, misurazioni e finitura</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>5.0000</PrezzoUnitario>
+        <PrezzoTotale>5.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>4</NumeroLinea>
+        <Descrizione>Campione 04 - controllo qualità, misurazioni e finitura</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>5.0000</PrezzoUnitario>
+        <PrezzoTotale>5.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>5</NumeroLinea>
+        <Descrizione>Campione 05 - controllo qualità, misurazioni e finitura</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>5.0000</PrezzoUnitario>
+        <PrezzoTotale>5.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>6</NumeroLinea>
+        <Descrizione>Campione 06 - controllo qualità, misurazioni e finitura</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>5.0000</PrezzoUnitario>
+        <PrezzoTotale>5.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>7</NumeroLinea>
+        <Descrizione>Campione 07 - controllo qualità, misurazioni e finitura</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>5.0000</PrezzoUnitario>
+        <PrezzoTotale>5.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>8</NumeroLinea>
+        <Descrizione>Campione 08 - controllo qualità, misurazioni e finitura</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>5.0000</PrezzoUnitario>
+        <PrezzoTotale>5.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>9</NumeroLinea>
+        <Descrizione>Campione 09 - controllo qualità, misurazioni e finitura</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>5.0000</PrezzoUnitario>
+        <PrezzoTotale>5.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>10</NumeroLinea>
+        <Descrizione>Campione 10 - controllo qualità, misurazioni e finitura</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>5.0000</PrezzoUnitario>
+        <PrezzoTotale>5.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>11</NumeroLinea>
+        <Descrizione>Campione 11 - controllo qualità, misurazioni e finitura</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>5.0000</PrezzoUnitario>
+        <PrezzoTotale>5.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>12</NumeroLinea>
+        <Descrizione>Campione 12 - controllo qualità, misurazioni e finitura</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>5.0000</PrezzoUnitario>
+        <PrezzoTotale>5.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>13</NumeroLinea>
+        <Descrizione>Campione 13 - controllo qualità, misurazioni e finitura</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>5.0000</PrezzoUnitario>
+        <PrezzoTotale>5.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>14</NumeroLinea>
+        <Descrizione>Campione 14 - controllo qualità, misurazioni e finitura</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>5.0000</PrezzoUnitario>
+        <PrezzoTotale>5.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>15</NumeroLinea>
+        <Descrizione>Campione 15 - controllo qualità, misurazioni e finitura</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>5.0000</PrezzoUnitario>
+        <PrezzoTotale>5.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>16</NumeroLinea>
+        <Descrizione>Campione 16 - controllo qualità, misurazioni e finitura</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>5.0000</PrezzoUnitario>
+        <PrezzoTotale>5.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>17</NumeroLinea>
+        <Descrizione>Campione 17 - controllo qualità, misurazioni e finitura</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>5.0000</PrezzoUnitario>
+        <PrezzoTotale>5.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>18</NumeroLinea>
+        <Descrizione>Campione 18 - controllo qualità, misurazioni e finitura</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>5.0000</PrezzoUnitario>
+        <PrezzoTotale>5.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>19</NumeroLinea>
+        <Descrizione>Campione 19 - controllo qualità, misurazioni e finitura</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>5.0000</PrezzoUnitario>
+        <PrezzoTotale>5.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>20</NumeroLinea>
+        <Descrizione>Campione 20 - controllo qualità, misurazioni e finitura</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>5.0000</PrezzoUnitario>
+        <PrezzoTotale>5.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>21</NumeroLinea>
+        <Descrizione>Campione 21 - controllo qualità, misurazioni e finitura</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>5.0000</PrezzoUnitario>
+        <PrezzoTotale>5.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>22</NumeroLinea>
+        <Descrizione>Campione 22 - controllo qualità, misurazioni e finitura</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>5.0000</PrezzoUnitario>
+        <PrezzoTotale>5.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>23</NumeroLinea>
+        <Descrizione>Campione 23 - controllo qualità, misurazioni e finitura</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>5.0000</PrezzoUnitario>
+        <PrezzoTotale>5.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>24</NumeroLinea>
+        <Descrizione>Campione 24 - controllo qualità, misurazioni e finitura</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>5.0000</PrezzoUnitario>
+        <PrezzoTotale>5.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>25</NumeroLinea>
+        <Descrizione>Campione 25 - controllo qualità, misurazioni e finitura</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>5.0000</PrezzoUnitario>
+        <PrezzoTotale>5.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>26</NumeroLinea>
+        <Descrizione>Campione 26 - controllo qualità, misurazioni e finitura</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>5.0000</PrezzoUnitario>
+        <PrezzoTotale>5.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>27</NumeroLinea>
+        <Descrizione>Campione 27 - controllo qualità, misurazioni e finitura</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>5.0000</PrezzoUnitario>
+        <PrezzoTotale>5.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>28</NumeroLinea>
+        <Descrizione>Campione 28 - controllo qualità, misurazioni e finitura</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>5.0000</PrezzoUnitario>
+        <PrezzoTotale>5.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>29</NumeroLinea>
+        <Descrizione>Campione 29 - controllo qualità, misurazioni e finitura</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>5.0000</PrezzoUnitario>
+        <PrezzoTotale>5.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>30</NumeroLinea>
+        <Descrizione>Campione 30 - controllo qualità, misurazioni e finitura</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>5.0000</PrezzoUnitario>
+        <PrezzoTotale>5.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>31</NumeroLinea>
+        <Descrizione>Campione 31 - controllo qualità, misurazioni e finitura</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>5.0000</PrezzoUnitario>
+        <PrezzoTotale>5.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>32</NumeroLinea>
+        <Descrizione>Campione 32 - controllo qualità, misurazioni e finitura</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>5.0000</PrezzoUnitario>
+        <PrezzoTotale>5.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>33</NumeroLinea>
+        <Descrizione>Campione 33 - controllo qualità, misurazioni e finitura</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>5.0000</PrezzoUnitario>
+        <PrezzoTotale>5.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>34</NumeroLinea>
+        <Descrizione>Campione 34 - controllo qualità, misurazioni e finitura</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>5.0000</PrezzoUnitario>
+        <PrezzoTotale>5.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>35</NumeroLinea>
+        <Descrizione>Campione 35 - controllo qualità, misurazioni e finitura</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>5.0000</PrezzoUnitario>
+        <PrezzoTotale>5.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>36</NumeroLinea>
+        <Descrizione>Campione 36 - controllo qualità, misurazioni e finitura</Descrizione>
+        <Quantita>1.00</Quantita>
+        <PrezzoUnitario>5.0000</PrezzoUnitario>
+        <PrezzoTotale>5.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <ImponibileImporto>180.00</ImponibileImporto>
+        <Imposta>39.60</Imposta>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+  </FatturaElettronicaBody>
+</p:FatturaElettronica>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Settings</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./utility.js"></script>
+</head>
+<body class="utility-window">
+  <main>
+    <form id="settings-form" hidden>
+      <div class="settings-fields">
+        <label for="language" data-i18n="language">Language</label>
+        <select id="language">
+          <option value="it" lang="it">Italiano</option>
+          <option value="en" lang="en">English</option>
+          <option value="fr" lang="fr">Français</option>
+          <option value="de" lang="de">Deutsch</option>
+        </select>
+        <label for="theme" data-i18n="theme">Theme</label>
+        <select id="theme">
+          <option value="system" data-i18n="theme_system">System</option>
+          <option value="light" data-i18n="theme_light">Light</option>
+          <option value="dark" data-i18n="theme_dark">Dark</option>
+        </select>
+      </div>
+      <p class="dialog-error" id="settings-error" role="status" data-i18n="settings_save_error" hidden></p>
+      <footer class="dialog-actions">
+        <button id="window-close" type="button" data-i18n="cancel">Cancel</button>
+        <button id="settings-save" type="submit" class="primary" data-i18n="save">Save</button>
+      </footer>
+    </form>
+    <p class="dialog-error" id="window-error" role="status" data-i18n="error_unavailable" hidden>The invoice viewer could not complete this action.</p>
+  </main>
+</body>
+</html>

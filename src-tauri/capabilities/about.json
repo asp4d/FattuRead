@@ -1,0 +1,6 @@
+{
+  "identifier": "about-window",
+  "description": "Local application information, author links and window controls",
+  "windows": ["about"],
+  "permissions": ["about-commands", "core:event:allow-listen", "core:window:allow-close", "core:window:allow-set-title"]
+}
