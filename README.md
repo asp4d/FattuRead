@@ -1,6 +1,10 @@
 # FattuRead
 
-FattuRead is an offline desktop viewer for Italian FatturaPA electronic invoices. It opens local XML files in read-only mode. FattuRead, `fatturead`, and `org.fatturead.viewer` are provisional names and identifiers.
+<p align="center">
+  <img src="src-tauri/icons/icon.png" alt="FattuRead app icon">
+</p>
+
+FattuRead 0.1.1 is an offline desktop viewer for Italian FatturaPA electronic invoices. It opens local XML files in read-only mode. FattuRead, `fatturead`, and `org.fatturead.viewer` are provisional names and identifiers.
 
 ## Development preview
 

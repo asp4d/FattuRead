@@ -22,6 +22,14 @@
   },
   "bundle": {
     "active": false,
-    "icon": ["icons/icon.png", "icons/icon.ico", "icons/icon.icns"]
+    "icon": ["icons/icon.png", "icons/icon.ico", "icons/icon.icns"],
+    "linux": {
+      "deb": {
+        "desktopTemplate": "linux/debian.desktop",
+        "files": {
+          "/usr/share/doc/fattu-read/copyright": "../LICENSE"
+        }
+      }
+    }
   }
 }

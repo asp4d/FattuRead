@@ -1,0 +1,21 @@
+[Desktop Entry]
+Type=Application
+Name={{name}}
+GenericName=Electronic Invoice Viewer
+GenericName[it]=Visualizzatore di fatture elettroniche
+GenericName[fr]=Visionneuse de factures électroniques
+GenericName[de]=Betrachter für elektronische Rechnungen
+Comment=Read and print Italian electronic invoices offline
+Comment[it]=Leggi e stampa fatture elettroniche italiane offline
+Comment[fr]=Lire et imprimer des factures électroniques italiennes hors ligne
+Comment[de]=Italienische elektronische Rechnungen offline lesen und drucken
+Exec={{exec}} %f
+Icon=/usr/share/icons/hicolor/128x128/apps/{{icon}}.png
+StartupWMClass={{icon}}
+Terminal=false
+Categories=Office;Viewer;
+MimeType=application/xml;
+Keywords=FatturaPA;invoice;e-invoice;electronic invoicing;XML;PDF;
+Keywords[it]=FatturaPA;fattura;fattura elettronica;fatturazione elettronica;XML;PDF;
+Keywords[fr]=FatturaPA;facture;facture électronique;facturation électronique;XML;PDF;
+Keywords[de]=FatturaPA;Rechnung;E-Rechnung;elektronische Rechnungsstellung;XML;PDF;
